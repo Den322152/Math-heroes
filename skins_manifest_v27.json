@@ -1,0 +1,869 @@
+{
+  "version": "27",
+  "description": "60 individually cropped full-body PNG skins; 30 boys and 30 girls. Each asset is 512x640 RGBA with transparent background and safe margins.",
+  "folders": {
+    "boys": "skins/boys/",
+    "girls": "skins/girls/"
+  },
+  "compatibility": "Flat copies are also present at skins/boy_skin_XX.png and skins/girl_skin_XX.png to preserve existing app paths.",
+  "category_ranges": {
+    "simple_items": {
+      "indices": "01-08",
+      "price_camertones": "100-400"
+    },
+    "ordinary_clothing": {
+      "indices": "09-16",
+      "price_camertones": "400-700"
+    },
+    "premium": {
+      "indices": "17-24",
+      "price_camertones": "700-1500"
+    },
+    "legendary": {
+      "indices": "25-30",
+      "price_camertones": "3000-6000"
+    }
+  },
+  "assets": [
+    {
+      "id": "boy_skin_01",
+      "file": "boy_skin_01.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        122,
+        24,
+        389,
+        616
+      ],
+      "display_name": "Кепка чемпиона"
+    },
+    {
+      "id": "boy_skin_02",
+      "file": "boy_skin_02.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        126,
+        24,
+        384,
+        616
+      ],
+      "display_name": "Очки умника"
+    },
+    {
+      "id": "boy_skin_03",
+      "file": "boy_skin_03.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        118,
+        24,
+        393,
+        616
+      ],
+      "display_name": "Наушники битмейкера"
+    },
+    {
+      "id": "boy_skin_04",
+      "file": "boy_skin_04.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        127,
+        25,
+        385,
+        616
+      ],
+      "display_name": "Рюкзак исследователя"
+    },
+    {
+      "id": "boy_skin_05",
+      "file": "boy_skin_05.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        103,
+        24,
+        408,
+        616
+      ],
+      "display_name": "Красный бандана"
+    },
+    {
+      "id": "boy_skin_06",
+      "file": "boy_skin_06.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        122,
+        24,
+        390,
+        616
+      ],
+      "display_name": "Спортивная повязка"
+    },
+    {
+      "id": "boy_skin_07",
+      "file": "boy_skin_07.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        131,
+        24,
+        380,
+        616
+      ],
+      "display_name": "Шарф путешественника"
+    },
+    {
+      "id": "boy_skin_08",
+      "file": "boy_skin_08.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        115,
+        24,
+        396,
+        616
+      ],
+      "display_name": "Маска героя"
+    },
+    {
+      "id": "boy_skin_09",
+      "file": "boy_skin_09.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        135,
+        24,
+        376,
+        616
+      ],
+      "display_name": "Школьник"
+    },
+    {
+      "id": "boy_skin_10",
+      "file": "boy_skin_10.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        131,
+        24,
+        381,
+        616
+      ],
+      "display_name": "Спортсмен"
+    },
+    {
+      "id": "boy_skin_11",
+      "file": "boy_skin_11.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        123,
+        24,
+        388,
+        616
+      ],
+      "display_name": "Уличный стиль"
+    },
+    {
+      "id": "boy_skin_12",
+      "file": "boy_skin_12.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        129,
+        24,
+        381,
+        616
+      ],
+      "display_name": "Скаут"
+    },
+    {
+      "id": "boy_skin_13",
+      "file": "boy_skin_13.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        137,
+        24,
+        375,
+        616
+      ],
+      "display_name": "Футболист"
+    },
+    {
+      "id": "boy_skin_14",
+      "file": "boy_skin_14.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        131,
+        24,
+        381,
+        616
+      ],
+      "display_name": "Джинсовый образ"
+    },
+    {
+      "id": "boy_skin_15",
+      "file": "boy_skin_15.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        118,
+        24,
+        392,
+        615
+      ],
+      "display_name": "Пилот"
+    },
+    {
+      "id": "boy_skin_16",
+      "file": "boy_skin_16.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        105,
+        24,
+        406,
+        616
+      ],
+      "display_name": "Моряк"
+    },
+    {
+      "id": "boy_skin_17",
+      "file": "boy_skin_17.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        93,
+        24,
+        418,
+        615
+      ],
+      "display_name": "Ниндзя"
+    },
+    {
+      "id": "boy_skin_18",
+      "file": "boy_skin_18.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        118,
+        24,
+        392,
+        616
+      ],
+      "display_name": "Кибергерой"
+    },
+    {
+      "id": "boy_skin_19",
+      "file": "boy_skin_19.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        84,
+        24,
+        428,
+        616
+      ],
+      "display_name": "Космонавт"
+    },
+    {
+      "id": "boy_skin_20",
+      "file": "boy_skin_20.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        47,
+        24,
+        463,
+        616
+      ],
+      "display_name": "Рыцарь света"
+    },
+    {
+      "id": "boy_skin_21",
+      "file": "boy_skin_21.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        65,
+        24,
+        448,
+        616
+      ],
+      "display_name": "Пират"
+    },
+    {
+      "id": "boy_skin_22",
+      "file": "boy_skin_22.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        81,
+        24,
+        429,
+        616
+      ],
+      "display_name": "Исследователь"
+    },
+    {
+      "id": "boy_skin_23",
+      "file": "boy_skin_23.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        59,
+        24,
+        452,
+        616
+      ],
+      "display_name": "Самурай"
+    },
+    {
+      "id": "boy_skin_24",
+      "file": "boy_skin_24.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        133,
+        24,
+        379,
+        616
+      ],
+      "display_name": "Супергерой"
+    },
+    {
+      "id": "boy_skin_25",
+      "file": "boy_skin_25.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        96,
+        24,
+        416,
+        616
+      ],
+      "display_name": "Золотой рыцарь"
+    },
+    {
+      "id": "boy_skin_26",
+      "file": "boy_skin_26.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        24,
+        31,
+        488,
+        608
+      ],
+      "display_name": "Ледяной воин"
+    },
+    {
+      "id": "boy_skin_27",
+      "file": "boy_skin_27.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        35,
+        488,
+        605
+      ],
+      "display_name": "Повелитель драконов"
+    },
+    {
+      "id": "boy_skin_28",
+      "file": "boy_skin_28.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        24,
+        488,
+        616
+      ],
+      "display_name": "Король героев"
+    },
+    {
+      "id": "boy_skin_29",
+      "file": "boy_skin_29.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        24,
+        28,
+        488,
+        611
+      ],
+      "display_name": "Ангел света"
+    },
+    {
+      "id": "boy_skin_30",
+      "file": "boy_skin_30.png",
+      "folder": "boys",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        24,
+        29,
+        488,
+        609
+      ],
+      "display_name": "Маг стихий"
+    },
+    {
+      "id": "girl_skin_01",
+      "file": "girl_skin_01.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        85,
+        24,
+        427,
+        616
+      ],
+      "display_name": "Розовая кепка"
+    },
+    {
+      "id": "girl_skin_02",
+      "file": "girl_skin_02.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        124,
+        24,
+        388,
+        616
+      ],
+      "display_name": "Очки модницы"
+    },
+    {
+      "id": "girl_skin_03",
+      "file": "girl_skin_03.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        87,
+        24,
+        425,
+        616
+      ],
+      "display_name": "Наушники мечты"
+    },
+    {
+      "id": "girl_skin_04",
+      "file": "girl_skin_04.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        90,
+        25,
+        422,
+        615
+      ],
+      "display_name": "Бант принцессы"
+    },
+    {
+      "id": "girl_skin_05",
+      "file": "girl_skin_05.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        106,
+        24,
+        406,
+        616
+      ],
+      "display_name": "Рюкзак с сердцем"
+    },
+    {
+      "id": "girl_skin_06",
+      "file": "girl_skin_06.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        83,
+        25,
+        428,
+        616
+      ],
+      "display_name": "Заколка-бабочка"
+    },
+    {
+      "id": "girl_skin_07",
+      "file": "girl_skin_07.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        88,
+        24,
+        423,
+        616
+      ],
+      "display_name": "Браслет дружбы"
+    },
+    {
+      "id": "girl_skin_08",
+      "file": "girl_skin_08.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        87,
+        25,
+        425,
+        616
+      ],
+      "display_name": "Шарф-звёздочка"
+    },
+    {
+      "id": "girl_skin_09",
+      "file": "girl_skin_09.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        104,
+        24,
+        407,
+        616
+      ],
+      "display_name": "Школьница"
+    },
+    {
+      "id": "girl_skin_10",
+      "file": "girl_skin_10.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        93,
+        24,
+        418,
+        616
+      ],
+      "display_name": "Спортсменка"
+    },
+    {
+      "id": "girl_skin_11",
+      "file": "girl_skin_11.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        75,
+        25,
+        437,
+        615
+      ],
+      "display_name": "Городской стиль"
+    },
+    {
+      "id": "girl_skin_12",
+      "file": "girl_skin_12.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        82,
+        24,
+        430,
+        616
+      ],
+      "display_name": "Путешественница"
+    },
+    {
+      "id": "girl_skin_13",
+      "file": "girl_skin_13.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        91,
+        24,
+        420,
+        616
+      ],
+      "display_name": "Танцовщица"
+    },
+    {
+      "id": "girl_skin_14",
+      "file": "girl_skin_14.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        71,
+        24,
+        441,
+        616
+      ],
+      "display_name": "Художница"
+    },
+    {
+      "id": "girl_skin_15",
+      "file": "girl_skin_15.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        57,
+        24,
+        454,
+        615
+      ],
+      "display_name": "Пилотесса"
+    },
+    {
+      "id": "girl_skin_16",
+      "file": "girl_skin_16.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        60,
+        24,
+        452,
+        616
+      ],
+      "display_name": "Морячка"
+    },
+    {
+      "id": "girl_skin_17",
+      "file": "girl_skin_17.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        93,
+        24,
+        418,
+        616
+      ],
+      "display_name": "Ниндзя"
+    },
+    {
+      "id": "girl_skin_18",
+      "file": "girl_skin_18.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        38,
+        24,
+        473,
+        616
+      ],
+      "display_name": "Кибергероиня"
+    },
+    {
+      "id": "girl_skin_19",
+      "file": "girl_skin_19.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        53,
+        487,
+        587
+      ],
+      "display_name": "Космонавтка"
+    },
+    {
+      "id": "girl_skin_20",
+      "file": "girl_skin_20.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        47,
+        487,
+        592
+      ],
+      "display_name": "Рыцарь света"
+    },
+    {
+      "id": "girl_skin_21",
+      "file": "girl_skin_21.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        60,
+        487,
+        580
+      ],
+      "display_name": "Фея"
+    },
+    {
+      "id": "girl_skin_22",
+      "file": "girl_skin_22.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        67,
+        487,
+        574
+      ],
+      "display_name": "Поп-звезда"
+    },
+    {
+      "id": "girl_skin_23",
+      "file": "girl_skin_23.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        81,
+        487,
+        558
+      ],
+      "display_name": "Волшебница"
+    },
+    {
+      "id": "girl_skin_24",
+      "file": "girl_skin_24.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        89,
+        487,
+        551
+      ],
+      "display_name": "Супергероиня"
+    },
+    {
+      "id": "girl_skin_25",
+      "file": "girl_skin_25.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        59,
+        487,
+        580
+      ],
+      "display_name": "Золотая принцесса"
+    },
+    {
+      "id": "girl_skin_26",
+      "file": "girl_skin_26.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        36,
+        487,
+        603
+      ],
+      "display_name": "Ледяная королева"
+    },
+    {
+      "id": "girl_skin_27",
+      "file": "girl_skin_27.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        48,
+        487,
+        591
+      ],
+      "display_name": "Королева цветов"
+    },
+    {
+      "id": "girl_skin_28",
+      "file": "girl_skin_28.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        33,
+        487,
+        608
+      ],
+      "display_name": "Королева звёзд"
+    },
+    {
+      "id": "girl_skin_29",
+      "file": "girl_skin_29.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        33,
+        25,
+        478,
+        615
+      ],
+      "display_name": "Ангел гармонии"
+    },
+    {
+      "id": "girl_skin_30",
+      "file": "girl_skin_30.png",
+      "folder": "girls",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        25,
+        60,
+        487,
+        579
+      ],
+      "display_name": "Повелительница магии"
+    }
+  ]
+}
