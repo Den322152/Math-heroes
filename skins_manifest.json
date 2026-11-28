@@ -1,0 +1,728 @@
+{
+  "version": "26",
+  "note": "60 individually cropped unique full-body character illustrations; consistent 512x640 PNGs; girls have transparent cutouts and boys retain soft studio-art backdrops; no recolor duplicates.",
+  "assets": [
+    {
+      "file": "boy_skin_01.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_02.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_03.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_04.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_05.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_06.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_07.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_08.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_09.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_10.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_11.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_12.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_13.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_14.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_15.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_16.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_17.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_18.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_19.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_20.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_21.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_22.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_23.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_24.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_25.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_26.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_27.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_28.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_29.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "boy_skin_30.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        0,
+        0,
+        512,
+        640
+      ]
+    },
+    {
+      "file": "girl_skin_01.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        85,
+        38,
+        427,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_02.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        128,
+        38,
+        383,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_03.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        86,
+        38,
+        425,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_04.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        96,
+        38,
+        416,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_05.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        111,
+        38,
+        400,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_06.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        89,
+        38,
+        422,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_07.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        76,
+        38,
+        436,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_08.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        72,
+        38,
+        440,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_09.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        93,
+        38,
+        418,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_10.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        80,
+        38,
+        432,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_11.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        48,
+        38,
+        464,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_12.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        66,
+        38,
+        446,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_13.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        57,
+        38,
+        454,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_14.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        35,
+        38,
+        477,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_15.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        43,
+        491,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_16.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        23,
+        38,
+        489,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_17.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        52,
+        38,
+        460,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_18.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        69,
+        491,
+        627
+      ]
+    },
+    {
+      "file": "girl_skin_19.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        117,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_20.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        22,
+        140,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_21.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        143,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_22.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        201,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_23.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        225,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_24.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        238,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_25.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        23,
+        38,
+        488,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_26.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        27,
+        38,
+        485,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_27.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        61,
+        491,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_28.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        27,
+        38,
+        484,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_29.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        32,
+        38,
+        480,
+        628
+      ]
+    },
+    {
+      "file": "girl_skin_30.png",
+      "width": 512,
+      "height": 640,
+      "content_bbox": [
+        21,
+        39,
+        491,
+        628
+      ]
+    }
+  ],
+  "display_names": {
+    "boy_skin_01": "Кепка чемпиона",
+    "boy_skin_02": "Очки умника",
+    "boy_skin_03": "Наушники битмейкера",
+    "boy_skin_04": "Рюкзак исследователя",
+    "boy_skin_05": "Красный бандана",
+    "boy_skin_06": "Спортивная повязка",
+    "boy_skin_07": "Шарф путешественника",
+    "boy_skin_08": "Маска героя",
+    "boy_skin_09": "Школьник",
+    "boy_skin_10": "Спортсмен",
+    "boy_skin_11": "Уличный стиль",
+    "boy_skin_12": "Скаут",
+    "boy_skin_13": "Футболист",
+    "boy_skin_14": "Джинсовый образ",
+    "boy_skin_15": "Пилот",
+    "boy_skin_16": "Моряк",
+    "boy_skin_17": "Ниндзя",
+    "boy_skin_18": "Кибергерой",
+    "boy_skin_19": "Космонавт",
+    "boy_skin_20": "Рыцарь света",
+    "boy_skin_21": "Пират",
+    "boy_skin_22": "Исследователь",
+    "boy_skin_23": "Самурай",
+    "boy_skin_24": "Супергерой",
+    "boy_skin_25": "Золотой рыцарь",
+    "boy_skin_26": "Ледяной воин",
+    "boy_skin_27": "Повелитель драконов",
+    "boy_skin_28": "Король героев",
+    "boy_skin_29": "Ангел света",
+    "boy_skin_30": "Маг стихий",
+    "girl_skin_01": "Розовая кепка",
+    "girl_skin_02": "Очки модницы",
+    "girl_skin_03": "Наушники мечты",
+    "girl_skin_04": "Бант принцессы",
+    "girl_skin_05": "Рюкзак с сердцем",
+    "girl_skin_06": "Заколка-бабочка",
+    "girl_skin_07": "Браслет дружбы",
+    "girl_skin_08": "Шарф-звёздочка",
+    "girl_skin_09": "Школьница",
+    "girl_skin_10": "Спортсменка",
+    "girl_skin_11": "Городской стиль",
+    "girl_skin_12": "Путешественница",
+    "girl_skin_13": "Танцовщица",
+    "girl_skin_14": "Художница",
+    "girl_skin_15": "Пилотесса",
+    "girl_skin_16": "Морячка",
+    "girl_skin_17": "Ниндзя",
+    "girl_skin_18": "Кибергероиня",
+    "girl_skin_19": "Космонавтка",
+    "girl_skin_20": "Рыцарь света",
+    "girl_skin_21": "Фея",
+    "girl_skin_22": "Поп-звезда",
+    "girl_skin_23": "Волшебница",
+    "girl_skin_24": "Супергероиня",
+    "girl_skin_25": "Золотая принцесса",
+    "girl_skin_26": "Ледяная королева",
+    "girl_skin_27": "Королева цветов",
+    "girl_skin_28": "Королева звёзд",
+    "girl_skin_29": "Ангел гармонии",
+    "girl_skin_30": "Повелительница магии"
+  }
+}
