@@ -1,0 +1,850 @@
+{
+  "version": "27",
+  "structure": {
+    "boy_base": "skins/boy_base.png",
+    "girl_base": "skins/girl_base.png",
+    "all_skins": "skins/boy_skin_01.png ... boy_skin_30.png and skins/girl_skin_01.png ... girl_skin_30.png"
+  },
+  "assets": [
+    {
+      "id": "boy_skin_01",
+      "gender": "boy",
+      "file": "skins/boy_skin_01.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        122,
+        24,
+        390,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_02",
+      "gender": "boy",
+      "file": "skins/boy_skin_02.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        126,
+        24,
+        385,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_03",
+      "gender": "boy",
+      "file": "skins/boy_skin_03.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        118,
+        24,
+        394,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_04",
+      "gender": "boy",
+      "file": "skins/boy_skin_04.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        126,
+        24,
+        385,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_05",
+      "gender": "boy",
+      "file": "skins/boy_skin_05.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        103,
+        24,
+        408,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_06",
+      "gender": "boy",
+      "file": "skins/boy_skin_06.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        121,
+        24,
+        390,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_07",
+      "gender": "boy",
+      "file": "skins/boy_skin_07.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        131,
+        24,
+        380,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_08",
+      "gender": "boy",
+      "file": "skins/boy_skin_08.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        115,
+        24,
+        396,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_09",
+      "gender": "boy",
+      "file": "skins/boy_skin_09.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        134,
+        24,
+        377,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_10",
+      "gender": "boy",
+      "file": "skins/boy_skin_10.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        130,
+        24,
+        381,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_11",
+      "gender": "boy",
+      "file": "skins/boy_skin_11.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        123,
+        24,
+        388,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_12",
+      "gender": "boy",
+      "file": "skins/boy_skin_12.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        129,
+        24,
+        382,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_13",
+      "gender": "boy",
+      "file": "skins/boy_skin_13.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        137,
+        24,
+        375,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_14",
+      "gender": "boy",
+      "file": "skins/boy_skin_14.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        131,
+        24,
+        381,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_15",
+      "gender": "boy",
+      "file": "skins/boy_skin_15.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        118,
+        24,
+        393,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_16",
+      "gender": "boy",
+      "file": "skins/boy_skin_16.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        105,
+        24,
+        407,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_17",
+      "gender": "boy",
+      "file": "skins/boy_skin_17.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        92,
+        24,
+        419,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_18",
+      "gender": "boy",
+      "file": "skins/boy_skin_18.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        118,
+        24,
+        393,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_19",
+      "gender": "boy",
+      "file": "skins/boy_skin_19.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        83,
+        24,
+        428,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_20",
+      "gender": "boy",
+      "file": "skins/boy_skin_20.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        47,
+        24,
+        464,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_21",
+      "gender": "boy",
+      "file": "skins/boy_skin_21.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        64,
+        24,
+        448,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_22",
+      "gender": "boy",
+      "file": "skins/boy_skin_22.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        81,
+        24,
+        430,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_23",
+      "gender": "boy",
+      "file": "skins/boy_skin_23.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        58,
+        24,
+        453,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_24",
+      "gender": "boy",
+      "file": "skins/boy_skin_24.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        133,
+        24,
+        379,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_25",
+      "gender": "boy",
+      "file": "skins/boy_skin_25.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        95,
+        24,
+        416,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_26",
+      "gender": "boy",
+      "file": "skins/boy_skin_26.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        31,
+        488,
+        609
+      ]
+    },
+    {
+      "id": "boy_skin_27",
+      "gender": "boy",
+      "file": "skins/boy_skin_27.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        35,
+        488,
+        605
+      ]
+    },
+    {
+      "id": "boy_skin_28",
+      "gender": "boy",
+      "file": "skins/boy_skin_28.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        24,
+        488,
+        616
+      ]
+    },
+    {
+      "id": "boy_skin_29",
+      "gender": "boy",
+      "file": "skins/boy_skin_29.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        28,
+        488,
+        612
+      ]
+    },
+    {
+      "id": "boy_skin_30",
+      "gender": "boy",
+      "file": "skins/boy_skin_30.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        29,
+        488,
+        610
+      ]
+    },
+    {
+      "id": "girl_skin_01",
+      "gender": "girl",
+      "file": "skins/girl_skin_01.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        84,
+        24,
+        428,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_02",
+      "gender": "girl",
+      "file": "skins/girl_skin_02.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        123,
+        24,
+        389,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_03",
+      "gender": "girl",
+      "file": "skins/girl_skin_03.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        86,
+        24,
+        426,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_04",
+      "gender": "girl",
+      "file": "skins/girl_skin_04.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        89,
+        24,
+        423,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_05",
+      "gender": "girl",
+      "file": "skins/girl_skin_05.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        105,
+        24,
+        407,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_06",
+      "gender": "girl",
+      "file": "skins/girl_skin_06.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        82,
+        24,
+        429,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_07",
+      "gender": "girl",
+      "file": "skins/girl_skin_07.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        87,
+        24,
+        424,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_08",
+      "gender": "girl",
+      "file": "skins/girl_skin_08.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        86,
+        24,
+        426,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_09",
+      "gender": "girl",
+      "file": "skins/girl_skin_09.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        103,
+        24,
+        408,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_10",
+      "gender": "girl",
+      "file": "skins/girl_skin_10.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        92,
+        24,
+        419,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_11",
+      "gender": "girl",
+      "file": "skins/girl_skin_11.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        74,
+        24,
+        438,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_12",
+      "gender": "girl",
+      "file": "skins/girl_skin_12.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        81,
+        24,
+        431,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_13",
+      "gender": "girl",
+      "file": "skins/girl_skin_13.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        90,
+        24,
+        421,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_14",
+      "gender": "girl",
+      "file": "skins/girl_skin_14.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        70,
+        24,
+        442,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_15",
+      "gender": "girl",
+      "file": "skins/girl_skin_15.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        56,
+        24,
+        455,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_16",
+      "gender": "girl",
+      "file": "skins/girl_skin_16.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        60,
+        24,
+        453,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_17",
+      "gender": "girl",
+      "file": "skins/girl_skin_17.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        92,
+        24,
+        419,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_18",
+      "gender": "girl",
+      "file": "skins/girl_skin_18.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        37,
+        24,
+        474,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_19",
+      "gender": "girl",
+      "file": "skins/girl_skin_19.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        52,
+        488,
+        587
+      ]
+    },
+    {
+      "id": "girl_skin_20",
+      "gender": "girl",
+      "file": "skins/girl_skin_20.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        47,
+        488,
+        592
+      ]
+    },
+    {
+      "id": "girl_skin_21",
+      "gender": "girl",
+      "file": "skins/girl_skin_21.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        60,
+        488,
+        580
+      ]
+    },
+    {
+      "id": "girl_skin_22",
+      "gender": "girl",
+      "file": "skins/girl_skin_22.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        66,
+        488,
+        574
+      ]
+    },
+    {
+      "id": "girl_skin_23",
+      "gender": "girl",
+      "file": "skins/girl_skin_23.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        80,
+        488,
+        559
+      ]
+    },
+    {
+      "id": "girl_skin_24",
+      "gender": "girl",
+      "file": "skins/girl_skin_24.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        88,
+        488,
+        552
+      ]
+    },
+    {
+      "id": "girl_skin_25",
+      "gender": "girl",
+      "file": "skins/girl_skin_25.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        58,
+        488,
+        581
+      ]
+    },
+    {
+      "id": "girl_skin_26",
+      "gender": "girl",
+      "file": "skins/girl_skin_26.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        35,
+        488,
+        604
+      ]
+    },
+    {
+      "id": "girl_skin_27",
+      "gender": "girl",
+      "file": "skins/girl_skin_27.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        48,
+        488,
+        592
+      ]
+    },
+    {
+      "id": "girl_skin_28",
+      "gender": "girl",
+      "file": "skins/girl_skin_28.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        32,
+        488,
+        608
+      ]
+    },
+    {
+      "id": "girl_skin_29",
+      "gender": "girl",
+      "file": "skins/girl_skin_29.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        32,
+        24,
+        478,
+        616
+      ]
+    },
+    {
+      "id": "girl_skin_30",
+      "gender": "girl",
+      "file": "skins/girl_skin_30.png",
+      "width": 512,
+      "height": 640,
+      "transparent_background": true,
+      "content_bbox": [
+        24,
+        59,
+        488,
+        580
+      ]
+    }
+  ]
+}
